@@ -40,6 +40,11 @@ https://apex.oracle.com/pls/apex/r/azmi/airline_management_system/login?session=
 |**2** |**[Tanzila Afrin](https://github.com/Tanzila-Afrin)** |**30%** |
 |**3** |**[Nur Uddin Bhuiyan Rafi](https://github.com/nur-rafi)** |**30%** |
 
+**Azizul Abedin Azmi** (Lead Developer; led development, testing, UI and report): [![GitHub](https://img.shields.io/badge/GitHub-Azizul%20Abedin%20Azmi-181717?logo=github&logoColor=white)](https://github.com/azizulabedinazmi) [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--5269--6900-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-5269-6900)
+
+**Tanzila Afrin** (Developer; testing, UI and report): [![GitHub](https://img.shields.io/badge/GitHub-Tanzila%20Afrin-181717?logo=github&logoColor=white)](https://github.com/Tanzila-Afrin) [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9724--662X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9724-662X)
+
+
 
 
 ## 1. E-R Model of the Project
@@ -136,7 +141,7 @@ https://apex.oracle.com/pls/apex/r/azmi/airline_management_system/login?session=
 
 |User name |Password |Role |User Activated |
 | - | - | - | - |
-|azmi |azmi007@@## |admin |1 |
+|azmi |See `project.sql` |admin |1 |
 
 ## 7. Concluding Remarks
 
@@ -161,7 +166,7 @@ Page 19
 
 ### 3. Default Login Credentials
 - **Username:** `azmi`
-- **Password:** `azmi007@@##`
+- **Password:** see the users `INSERT` statement in `project.sql`
 
 Once these steps are completed, you should be able to log in using the default credentials.
 
